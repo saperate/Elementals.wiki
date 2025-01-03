@@ -1,8 +1,8 @@
 ## Directory
-### [General](wiki#general)
+### [General](#general)
 
-### [Bending](wiki#bending)
+### [Bending](#bending)
 
-### [Items](wiki#items)
+### [Items](#items)
 
-### [For devs](wiki#for-devs)
+### [For devs](#for-devs)
