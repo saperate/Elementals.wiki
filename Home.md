@@ -37,5 +37,5 @@ You can join our discord server here: https://discord.gg/qhsJWvtRY7
 * Dirt Bottle
 * Lightning Bottle
 ### For devs
-* Making an addon
+* [Making an addon](Making-an-Addon)
 
