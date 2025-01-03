@@ -1,0 +1,40 @@
+## Welcome to the Elementals wiki!
+
+Elementals is a mod that allows you to control the four [elements]() in Avatar: The Last Airbender along with their [sub-elements]()\
+Here you will find information about the mod, how it works and how you can [make an addons]() for it.\
+\
+You can join our discord server here: https://discord.gg/qhsJWvtRY7
+
+***
+
+## If you are new and you have issues with the mod
+It is highly recommended you check out the [FAQ]() before [opening a bug report]() or asking for help on the [discord server](https://discord.gg/qhsJWvtRY7)
+\
+## Wiki Directory
+
+### General
+* Getting started
+* Planned features
+* Getting help
+* Reporting a bug
+
+### Bending
+* Abilities
+* Elements
+   * Water
+   * Earth
+   * Fire
+   * Air
+* Sub-Elements
+   * Lightning
+   * Blood
+### Items
+* Boomerang
+* Water Pouch
+* Dirt Bottle
+* Lightning Bottle
+### For devs
+* Making an addon
+
+
+###### This wiki is not complete, the links may not work, it is recommended you go to the discord server for now
