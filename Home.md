@@ -40,4 +40,4 @@ You can join our discord server here: https://discord.gg/qhsJWvtRY7
 * Making an addon
 
 
-###### This wiki is not complete, the links may not work, it is recommended you go to the discord server for now
+_This wiki is not complete, the links may not work, it is recommended you go to the discord server for now_
