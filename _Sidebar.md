@@ -1,9 +1,5 @@
 ## Directory
 ### [General](https://github.com/saperate/Elementals/wiki#general)
-* Getting started
-* Planned features
-* Getting help
-* Reporting a bug
 
 ### [Bending](https://github.com/saperate/Elementals/wiki#bending)
 
