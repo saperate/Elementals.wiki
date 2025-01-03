@@ -1,8 +1,8 @@
 ## Directory
-### [General](https://github.com/saperate/Elementals/wiki#general)
+### [General](wiki#general)
 
-### [Bending](https://github.com/saperate/Elementals/wiki#bending)
+### [Bending](wiki#bending)
 
-### [Items](https://github.com/saperate/Elementals/wiki#items)
+### [Items](wiki#items)
 
-### [For devs](https://github.com/saperate/Elementals/wiki#for-devs)
+### [For devs](wiki#for-devs)
