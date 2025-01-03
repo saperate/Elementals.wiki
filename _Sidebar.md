@@ -5,10 +5,7 @@
 * Getting help
 * Reporting a bug
 
-### Bending
-* Abilities
-* Elements
-* Sub-Elements
+### [Bending](https://github.com/saperate/Elementals/wiki#bending)
 
 ### Items
 
