@@ -39,5 +39,3 @@ You can join our discord server here: https://discord.gg/qhsJWvtRY7
 ### For devs
 * Making an addon
 
-
-_This wiki is not complete, the links may not work, it is recommended you go to the discord server for now_
