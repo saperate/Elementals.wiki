@@ -2,7 +2,7 @@
 ***
 
 _**If you are new and you have issues with the mod**_\
-It is highly recommended you check out the [FAQ]() before [opening a bug report](Getting-Help) or asking for help on the [discord server](https://discord.gg/qhsJWvtRY7)
+It is highly recommended you check out the [FAQ](FAQ) before [opening a bug report](Getting-Help) or asking for help on the [discord server](https://discord.gg/qhsJWvtRY7)
 
 ***
 
