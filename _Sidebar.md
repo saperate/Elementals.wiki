@@ -1,3 +1,4 @@
+## Directory
 ### General
 * Getting started
 * Planned features
@@ -23,4 +24,3 @@
 
 ### For devs
 * Making an addon
-\
