@@ -1,4 +1,4 @@
-## Making a bug report
+
 There are two ways to open a bug report for this project
 * Through the [discord server](https://discord.gg/qhsJWvtRY7) (Recommended)
 * Through the issues tab of this repository
