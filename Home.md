@@ -34,6 +34,7 @@ You can join our discord server here: https://discord.gg/qhsJWvtRY7
 ### Items
 * Boomerang
 * Water Pouch
+* Scrolls
 * Dirt Bottle
 * Lightning Bottle
 ### For devs
