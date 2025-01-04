@@ -1,3 +1,6 @@
+### Reference
+Here is a repository with the code to an example addon: https://github.com/saperate/ElementalsExampleAddon
+
 ### Setting up your mod
 * First of all, you need to setup your own mod in order to make an addon. The [fabric mod template generator](https://fabricmc.net/develop/template/) will get your project started. Usually you don't really need to change the advanced options.
 * Then you can import it in your favorite IDE (If you don't know what it is, look for Intellij)
@@ -38,6 +41,3 @@ Choosing a version for your addon is very easy, just follow these steps.\
 3. Locate the Version ID and copy it
 4. Paste it in the gradle.properties
 
-
-Work in progress
-In the meantime, look at the example addon: https://github.com/saperate/ElementalsExampleAddon
