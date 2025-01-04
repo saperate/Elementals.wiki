@@ -17,9 +17,10 @@ You can join our discord server here: https://discord.gg/qhsJWvtRY7
 
 ### General
 * Getting started
+* [Frequently asked questions](wiki/FAQ)
 * Planned features
 * Making a suggestion
-* Getting help
+* [Getting help](wiki/Getting-Help)
 * [Reporting a bug](reporting-a-bug)
 
 ### Bending
