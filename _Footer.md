@@ -1,1 +1,1 @@
-_This wiki is not complete, the links may not work, it is recommended you go to the [discord server](https://discord.gg/qhsJWvtRY7) for now_
+_This wiki is not complete, the links may not work, it is recommended you go to the [discord server](https://discord.gg/qhsJWvtRY7) if it doesn't work_
