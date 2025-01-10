@@ -14,7 +14,7 @@ This is the only scroll with no purpose, it is unobtainable and purely decorativ
 These scrolls are unobtainable by design, because they allow users to get more than 1 element. If this is something you want, you can use a datapack to make them spawn.
 
 
-### Sub-Elements Scrolls
+### Sub-Bending Scrolls
 ![Lightning Scroll](https://github.com/saperate/Elementals/blob/1.20.1/src/main/resources/assets/elementals/textures/item/lightning_scroll.png)
 ![Blood Scroll](https://github.com/saperate/Elementals/blob/1.20.1/src/main/resources/assets/elementals/textures/item/blood_scroll.png)\
 These are the only scrolls that can be obtained in survival. Once obtained, they can only be used if the skill tree of the parent element (ex: Lightning -> Fire) is complete\
