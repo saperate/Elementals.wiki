@@ -11,7 +11,7 @@ Here is a list of commonly asked questions, if your answer isn't here, you shoul
 > Before [making a suggestion](), you should check out [planned features]() first.
 
 ### There's a bug, how do I report it ?
-> Refer to the [reporting a bug](wiki/Reporting-a-bug) article
+> Refer to the [reporting a bug](/Reporting-a-bug) article
 
 ### My question isn't listed here, what do I do ?
 > If your question isn't listed here, you can join the [discord server](https://discord.gg/qhsJWvtRY7) and ask there
