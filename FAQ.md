@@ -5,7 +5,7 @@ Here is a list of commonly asked questions, if your answer isn't here, you shoul
 > You get levels by using your abilities. The amount you gain is proportional to the amount of (chi)[] used. If you have access to operator commands, you can the `/bending level <set>` command
 
 ### How do I obtain sub-bending ?
-> Sub-bendings can be obtained with [scrolls]() found in structures throughout the world.
+> Sub-bendings can be obtained with [scrolls](scrolls) found in structures throughout the world.
 
 ### Can you add X ?
 > Before [making a suggestion](), you should check out [planned features]() first.
