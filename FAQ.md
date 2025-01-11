@@ -7,6 +7,9 @@ Here is a list of commonly asked questions, if your answer isn't here, you shoul
 ### How do I obtain sub-bending ?
 > Sub-bendings can be obtained with [scrolls](scrolls) found in structures throughout the world.
 
+### The keybinds aren't working / I can't use my abilities ?
+> If your keybinds are not working, you should check that they do not conflict with another mod's.
+
 ### Can you add X ?
 > Before [making a suggestion](), you should check out [planned features]() first.
 
