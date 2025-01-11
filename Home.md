@@ -16,11 +16,11 @@ You can join our discord server here: https://discord.gg/qhsJWvtRY7
 ## Wiki Directory
 
 ### General
-* Getting started
-* [Frequently asked questions (FAQ)](wiki/FAQ)
-* Planned features
-* Making a suggestion
-* [Getting help](wiki/Getting-Help)
+* [Getting started](Getting-started)
+* [Frequently asked questions (FAQ)](FAQ)
+* [Planned features](Planned-features)
+* [Making a suggestion](Making-a-suggestion)
+* [Getting help](Getting-Help)
 * [Reporting a bug](reporting-a-bug)
 
 ### Bending
