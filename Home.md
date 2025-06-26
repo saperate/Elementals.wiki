@@ -8,8 +8,8 @@ It is highly recommended you check out the [FAQ](FAQ) before [opening a bug repo
 
 ## Welcome to the Elementals wiki!
 
-Elementals is a mod that allows you to control the four [elements]() in Avatar: The Last Airbender along with their [sub-elements]()\
-Here you will find information about the mod, how it works and how you can [make an addons]() for it.\
+Elementals is a mod that allows you to control the four [elements](Elements) in Avatar: The Last Airbender along with their [sub-elements](Sub-Elements)\
+Here you will find information about the mod, how it works and how you can [make an addons](Making-an-Addon) for it.\
 \
 You can join our discord server here: https://discord.gg/qhsJWvtRY7
 
