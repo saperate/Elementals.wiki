@@ -34,10 +34,10 @@ You can join our discord server here: https://discord.gg/qhsJWvtRY7
    * Lightning
    * Blood
 ### Items
-* Boomerang
-* Water Pouch
+* [Boomerang](Boomerang)
+* [Water Pouch](Water-Pouch)
 * [Scrolls](Scrolls)
-* Dirt Bottle
+* [Dirt Bottle](Dirt-Bottle)
 * Lightning Bottle
 ### For devs
 * [Making an addon](Making-an-Addon)
