@@ -11,7 +11,7 @@ This is the only scroll with no purpose, it is unobtainable and purely decorativ
 ![Earth Scroll](https://github.com/saperate/Elementals/blob/1.20.1/src/main/resources/assets/elementals/textures/item/earth_scroll.png)
 ![Fire Scroll](https://github.com/saperate/Elementals/blob/1.20.1/src/main/resources/assets/elementals/textures/item/fire_scroll.png)
 ![Air Scroll](https://github.com/saperate/Elementals/blob/1.20.1/src/main/resources/assets/elementals/textures/item/air_scroll.png)\
-These scrolls are unobtainable by design, because they allow users to get more than 1 element. If this is something you want, you can use a datapack to make them spawn.
+These scrolls are unobtainable by design, because they allow users to get more than 1 element. If this is something you want, you can use a datapack or [this mod](https://modrinth.com/mod/craftable-scrolls-addon-for-elementals) to make them spawn.
 
 
 ### Sub-Bending Scrolls
