@@ -1,5 +1,5 @@
 # LIST OF COMMANDS
-- ** /bending element **
+- **/bending element**
 Adds or removes an element from a player. 
 - Examples: To add the element of fire to yourself,** /bending element add fire @s **
                        To remove the element of water from yourself, **/bending element remove water @s**
@@ -14,7 +14,7 @@ Modifies the bending level of a player.
                        To set your own level to 100, **/bending level set 100 @s**
                        To see your own bending level, **/bending level get @s**
 =------------------------------------------------------------------------------=
-**/bending reset**
+- **/bending reset**
 Resets a player's chi usage, refilling the chi bar.
 - Example: To reset your own chi, **/bending reset @s**
 =------------------------------------------------------------------------------=
