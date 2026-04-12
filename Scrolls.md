@@ -16,7 +16,8 @@ These scrolls are unobtainable by design, because they allow users to get more t
 
 ### Sub-Bending Scrolls
 ![Lightning Scroll](https://github.com/saperate/Elementals/blob/1.20.1/src/main/resources/assets/elementals/textures/item/lightning_scroll.png)
-![Blood Scroll](https://github.com/saperate/Elementals/blob/1.20.1/src/main/resources/assets/elementals/textures/item/blood_scroll.png)\
+![Blood Scroll](https://github.com/saperate/Elementals/blob/1.20.1/src/main/resources/assets/elementals/textures/item/blood_scroll.png)
+![Blood Scroll](https://github.com/saperate/Elementals/blob/1.20.1/src/main/resources/assets/elementals/textures/item/metal_scroll.png)\
 These are the only scrolls that can be obtained in survival. Once obtained, they can only be used if the skill tree of the parent element (ex: Lightning -> Fire) is complete\
 This is how you can obtain each scroll:
 
