@@ -26,3 +26,7 @@ Lightning
 Blood
 - Use a brush in the witch stake
 - Found in swamps
+
+Metal
+- Use a brush in toph's cage
+- Found in savannas
