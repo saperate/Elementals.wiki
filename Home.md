@@ -19,7 +19,7 @@ You can join our discord server here: https://discord.gg/qhsJWvtRY7
 * [Getting started](Getting-started)
 * [Frequently asked questions (FAQ)](FAQ)
 * [List of commands](commands-list)
-* [Planned features](Planned-features)
+* [Planned features](https://saperate.youtrack.cloud/issues/ELEM)
 * [Making a suggestion](Making-a-suggestion)
 * [Getting help](Getting-Help)
 * [Reporting a bug](reporting-a-bug)
